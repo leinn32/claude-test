@@ -1,0 +1,29 @@
+tenant_id: integrity
+display_name: "Integrity.cx (internal, v0)"
+autonomy_ceiling: recommend
+credentials:
+  env_prefix: INTEGRITY
+  required:
+    - ELASTIC_URL
+    - ELASTIC_API_KEY
+    - LAKE_S3_ENDPOINT
+    - LAKE_S3_ACCESS_KEY
+    - LAKE_S3_SECRET_KEY
+    - LAKE_ICEBERG_CATALOG_URI
+    - TRACECAT_URL
+    - TRACECAT_API_KEY
+    - VIRUSTOTAL_API_KEY
+    - SHODAN_API_KEY
+    - NVD_API_KEY
+    - MISP_URL
+    - MISP_API_KEY
+isolation:
+  memory: none
+  lake_prefix: "s3://integrity-soc-lake/tenant=integrity/"
+  elastic_space: "tenant-integrity"
+  tracecat_workspace: "integrity"
+  data_region: ca-central-1
+fixtures:
+  events: eval/fixtures/events
+  lake: eval/fixtures/lake
+  enrichment: eval/fixtures/enrichment

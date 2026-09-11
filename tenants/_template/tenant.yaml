@@ -1,0 +1,30 @@
+# Copy this directory to tenants/<tenant_id>/ and edit. Secrets NEVER go here.
+tenant_id: template
+display_name: "Template Tenant"
+autonomy_ceiling: recommend          # v0 hard ceiling; gates/policy.py enforces, this only documents
+credentials:
+  env_prefix: TEMPLATE               # -> TEMPLATE_ELASTIC_API_KEY etc. in .env
+  required:
+    - ELASTIC_URL
+    - ELASTIC_API_KEY                # Elastic API key with read-only role on the tenant space
+    - LAKE_S3_ENDPOINT
+    - LAKE_S3_ACCESS_KEY             # scoped IAM: s3:GetObject/ListBucket on lake_prefix only
+    - LAKE_S3_SECRET_KEY
+    - LAKE_ICEBERG_CATALOG_URI
+    - TRACECAT_URL
+    - TRACECAT_API_KEY               # Tracecat service account scoped to tracecat_workspace
+    - VIRUSTOTAL_API_KEY
+    - SHODAN_API_KEY
+    - NVD_API_KEY
+    - MISP_URL
+    - MISP_API_KEY
+isolation:
+  memory: none
+  lake_prefix: "s3://integrity-soc-lake/tenant=template/"
+  elastic_space: "tenant-template"
+  tracecat_workspace: "template"
+  data_region: ca-central-1
+fixtures:
+  events: eval/fixtures/events
+  lake: eval/fixtures/lake
+  enrichment: eval/fixtures/enrichment
