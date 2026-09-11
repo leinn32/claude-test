@@ -1,0 +1,45 @@
+{
+  "class_uid": 2004,
+  "alert_id": "al-T1547.001",
+  "tenant_id": "integrity",
+  "time": "2026-09-01T14:00:00Z",
+  "severity_id": 3,
+  "title": "Registry Run Key (T1547.001)",
+  "rule_id": "rule-T1547.001",
+  "rule_name": "Registry Run Key (T1547.001)",
+  "source": "elastic",
+  "attacks": [
+    {
+      "technique_id": "T1547.001",
+      "technique_name": "Registry Run Key",
+      "tactic": "persistence"
+    }
+  ],
+  "host": "wks-022",
+  "user": "asmith",
+  "evidences": [
+    {
+      "kind": "process",
+      "data": {
+        "process": {
+          "command_line": "reg add HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run /v Upd /d C:\\Temp\\x.exe",
+          "name": "reg",
+          "hash": {
+            "sha256": "c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3"
+          }
+        }
+      }
+    }
+  ],
+  "raw": {
+    "context": {
+      "change_ticket": null
+    },
+    "kibana.alert.rule.uuid": "rule-T1547.001"
+  },
+  "label": {
+    "ground_truth": "malicious",
+    "technique_id": "T1547.001",
+    "source": "atomic-red-team:Registry Run Key"
+  }
+}

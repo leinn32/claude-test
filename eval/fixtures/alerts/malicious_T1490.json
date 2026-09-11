@@ -1,0 +1,45 @@
+{
+  "class_uid": 2004,
+  "alert_id": "al-T1490",
+  "tenant_id": "integrity",
+  "time": "2026-09-01T14:00:00Z",
+  "severity_id": 5,
+  "title": "Inhibit Recovery (T1490)",
+  "rule_id": "rule-T1490",
+  "rule_name": "Inhibit Recovery (T1490)",
+  "source": "elastic",
+  "attacks": [
+    {
+      "technique_id": "T1490",
+      "technique_name": "Inhibit Recovery",
+      "tactic": "impact"
+    }
+  ],
+  "host": "srv-db-1",
+  "user": "svc_sql",
+  "evidences": [
+    {
+      "kind": "process",
+      "data": {
+        "process": {
+          "command_line": "vssadmin delete shadows /all /quiet",
+          "name": "vssadmin",
+          "hash": {
+            "sha256": "e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5"
+          }
+        }
+      }
+    }
+  ],
+  "raw": {
+    "context": {
+      "change_ticket": null
+    },
+    "kibana.alert.rule.uuid": "rule-T1490"
+  },
+  "label": {
+    "ground_truth": "malicious",
+    "technique_id": "T1490",
+    "source": "atomic-red-team:Inhibit Recovery"
+  }
+}

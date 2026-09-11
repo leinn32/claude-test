@@ -1,0 +1,42 @@
+{
+  "class_uid": 2004,
+  "alert_id": "al-B-winupdate",
+  "tenant_id": "integrity",
+  "time": "2026-09-01T14:00:00Z",
+  "severity_id": 1,
+  "title": "Admin activity B-winupdate",
+  "rule_id": "rule-N/A",
+  "rule_name": "Admin activity B-winupdate",
+  "source": "elastic",
+  "attacks": [],
+  "host": "wks-055",
+  "user": "svc_wu",
+  "evidences": [
+    {
+      "kind": "process",
+      "data": {
+        "process": {
+          "command_line": "wuauclt /detectnow",
+          "name": "wuauclt",
+          "hash": {
+            "sha256": "9292929292929292929292929292929292929292929292929292929292929292"
+          }
+        },
+        "destination": {
+          "ip": "199.16.156.2"
+        }
+      }
+    }
+  ],
+  "raw": {
+    "context": {
+      "sccm_deployment": "DEP-7799"
+    },
+    "kibana.alert.rule.uuid": "rule-N/A"
+  },
+  "label": {
+    "ground_truth": "benign",
+    "technique_id": null,
+    "source": "internal:B-winupdate"
+  }
+}

@@ -1,0 +1,228 @@
+{
+  "hash": {
+    "a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1": {
+      "provider": "virustotal",
+      "verdict": "malicious",
+      "detail": {
+        "positives": 47,
+        "total": 72,
+        "family": "generic-trojan"
+      }
+    },
+    "b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2": {
+      "provider": "virustotal",
+      "verdict": "malicious",
+      "detail": {
+        "positives": 47,
+        "total": 72,
+        "family": "generic-trojan"
+      }
+    },
+    "c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3": {
+      "provider": "virustotal",
+      "verdict": "malicious",
+      "detail": {
+        "positives": 47,
+        "total": 72,
+        "family": "generic-trojan"
+      }
+    },
+    "d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4": {
+      "provider": "virustotal",
+      "verdict": "malicious",
+      "detail": {
+        "positives": 47,
+        "total": 72,
+        "family": "generic-trojan"
+      }
+    },
+    "e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5": {
+      "provider": "virustotal",
+      "verdict": "malicious",
+      "detail": {
+        "positives": 47,
+        "total": 72,
+        "family": "generic-trojan"
+      }
+    },
+    "f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6": {
+      "provider": "virustotal",
+      "verdict": "malicious",
+      "detail": {
+        "positives": 47,
+        "total": 72,
+        "family": "generic-trojan"
+      }
+    },
+    "a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7": {
+      "provider": "virustotal",
+      "verdict": "malicious",
+      "detail": {
+        "positives": 47,
+        "total": 72,
+        "family": "generic-trojan"
+      }
+    },
+    "b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8": {
+      "provider": "virustotal",
+      "verdict": "malicious",
+      "detail": {
+        "positives": 47,
+        "total": 72,
+        "family": "generic-trojan"
+      }
+    },
+    "c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9": {
+      "provider": "virustotal",
+      "verdict": "malicious",
+      "detail": {
+        "positives": 47,
+        "total": 72,
+        "family": "generic-trojan"
+      }
+    },
+    "dadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadada": {
+      "provider": "virustotal",
+      "verdict": "malicious",
+      "detail": {
+        "positives": 47,
+        "total": 72,
+        "family": "generic-trojan"
+      }
+    },
+    "1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a": {
+      "provider": "virustotal",
+      "verdict": "benign",
+      "detail": {
+        "positives": 0,
+        "total": 72
+      }
+    },
+    "2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b": {
+      "provider": "virustotal",
+      "verdict": "benign",
+      "detail": {
+        "positives": 0,
+        "total": 72
+      }
+    },
+    "3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c": {
+      "provider": "virustotal",
+      "verdict": "benign",
+      "detail": {
+        "positives": 0,
+        "total": 72
+      }
+    },
+    "4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d": {
+      "provider": "virustotal",
+      "verdict": "benign",
+      "detail": {
+        "positives": 0,
+        "total": 72
+      }
+    },
+    "5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e": {
+      "provider": "virustotal",
+      "verdict": "benign",
+      "detail": {
+        "positives": 0,
+        "total": 72
+      }
+    },
+    "6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f": {
+      "provider": "virustotal",
+      "verdict": "benign",
+      "detail": {
+        "positives": 0,
+        "total": 72
+      }
+    },
+    "7070707070707070707070707070707070707070707070707070707070707070": {
+      "provider": "virustotal",
+      "verdict": "benign",
+      "detail": {
+        "positives": 0,
+        "total": 72
+      }
+    },
+    "8181818181818181818181818181818181818181818181818181818181818181": {
+      "provider": "virustotal",
+      "verdict": "benign",
+      "detail": {
+        "positives": 0,
+        "total": 72
+      }
+    },
+    "9292929292929292929292929292929292929292929292929292929292929292": {
+      "provider": "virustotal",
+      "verdict": "benign",
+      "detail": {
+        "positives": 0,
+        "total": 72
+      }
+    },
+    "a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3": {
+      "provider": "virustotal",
+      "verdict": "benign",
+      "detail": {
+        "positives": 0,
+        "total": 72
+      }
+    }
+  },
+  "ip": {
+    "203.0.113.10": {
+      "provider": "shodan",
+      "verdict": "malicious",
+      "detail": {
+        "tags": [
+          "c2",
+          "cobalt-strike"
+        ]
+      }
+    },
+    "203.0.113.7": {
+      "provider": "shodan",
+      "verdict": "malicious",
+      "detail": {
+        "tags": [
+          "malware-hosting"
+        ]
+      }
+    },
+    "198.51.100.23": {
+      "provider": "shodan",
+      "verdict": "suspicious",
+      "detail": {
+        "tags": [
+          "scanner"
+        ]
+      }
+    },
+    "198.51.100.9": {
+      "provider": "shodan",
+      "verdict": "malicious",
+      "detail": {
+        "tags": [
+          "c2"
+        ]
+      }
+    },
+    "199.16.156.1": {
+      "provider": "shodan",
+      "verdict": "benign",
+      "detail": {
+        "org": "Chocolatey CDN"
+      }
+    },
+    "199.16.156.2": {
+      "provider": "shodan",
+      "verdict": "benign",
+      "detail": {
+        "org": "Microsoft Update"
+      }
+    }
+  },
+  "cve": {}
+}

@@ -1,0 +1,45 @@
+{
+  "class_uid": 2004,
+  "alert_id": "al-T1562.001",
+  "tenant_id": "integrity",
+  "time": "2026-09-01T14:00:00Z",
+  "severity_id": 4,
+  "title": "Disable Defender (T1562.001)",
+  "rule_id": "rule-T1562.001",
+  "rule_name": "Disable Defender (T1562.001)",
+  "source": "elastic",
+  "attacks": [
+    {
+      "technique_id": "T1562.001",
+      "technique_name": "Disable Defender",
+      "tactic": "defense-evasion"
+    }
+  ],
+  "host": "wks-045",
+  "user": "ckent",
+  "evidences": [
+    {
+      "kind": "process",
+      "data": {
+        "process": {
+          "command_line": "Set-MpPreference -DisableRealtimeMonitoring $true",
+          "name": "Set-MpPreference",
+          "hash": {
+            "sha256": "b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8b8"
+          }
+        }
+      }
+    }
+  ],
+  "raw": {
+    "context": {
+      "change_ticket": null
+    },
+    "kibana.alert.rule.uuid": "rule-T1562.001"
+  },
+  "label": {
+    "ground_truth": "malicious",
+    "technique_id": "T1562.001",
+    "source": "atomic-red-team:Disable Defender"
+  }
+}

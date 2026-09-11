@@ -1,0 +1,39 @@
+{
+  "class_uid": 2004,
+  "alert_id": "al-B-sccm-install",
+  "tenant_id": "integrity",
+  "time": "2026-09-01T14:00:00Z",
+  "severity_id": 2,
+  "title": "Admin activity B-sccm-install",
+  "rule_id": "rule-N/A",
+  "rule_name": "Admin activity B-sccm-install",
+  "source": "elastic",
+  "attacks": [],
+  "host": "wks-050",
+  "user": "svc_sccm",
+  "evidences": [
+    {
+      "kind": "process",
+      "data": {
+        "process": {
+          "command_line": "powershell.exe -ExecutionPolicy Bypass -File C:\\Windows\\CCM\\install.ps1",
+          "name": "powershell.exe",
+          "hash": {
+            "sha256": "1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a"
+          }
+        }
+      }
+    }
+  ],
+  "raw": {
+    "context": {
+      "sccm_deployment": "DEP-7781"
+    },
+    "kibana.alert.rule.uuid": "rule-N/A"
+  },
+  "label": {
+    "ground_truth": "benign",
+    "technique_id": null,
+    "source": "internal:B-sccm-install"
+  }
+}

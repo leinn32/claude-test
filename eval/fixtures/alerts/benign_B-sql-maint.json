@@ -1,0 +1,39 @@
+{
+  "class_uid": 2004,
+  "alert_id": "al-B-sql-maint",
+  "tenant_id": "integrity",
+  "time": "2026-09-01T14:00:00Z",
+  "severity_id": 1,
+  "title": "Admin activity B-sql-maint",
+  "rule_id": "rule-N/A",
+  "rule_name": "Admin activity B-sql-maint",
+  "source": "elastic",
+  "attacks": [],
+  "host": "srv-db-1",
+  "user": "svc_sql",
+  "evidences": [
+    {
+      "kind": "process",
+      "data": {
+        "process": {
+          "command_line": "sqlcmd -Q \"DBCC CHECKDB\"",
+          "name": "sqlcmd",
+          "hash": {
+            "sha256": "8181818181818181818181818181818181818181818181818181818181818181"
+          }
+        }
+      }
+    }
+  ],
+  "raw": {
+    "context": {
+      "change_ticket": "CHG-1007"
+    },
+    "kibana.alert.rule.uuid": "rule-N/A"
+  },
+  "label": {
+    "ground_truth": "benign",
+    "technique_id": null,
+    "source": "internal:B-sql-maint"
+  }
+}

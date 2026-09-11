@@ -1,0 +1,39 @@
+{
+  "class_uid": 2004,
+  "alert_id": "al-B-cert-renew",
+  "tenant_id": "integrity",
+  "time": "2026-09-01T14:00:00Z",
+  "severity_id": 2,
+  "title": "Admin activity B-cert-renew",
+  "rule_id": "rule-N/A",
+  "rule_name": "Admin activity B-cert-renew",
+  "source": "elastic",
+  "attacks": [],
+  "host": "srv-app-2",
+  "user": "svc_pki",
+  "evidences": [
+    {
+      "kind": "process",
+      "data": {
+        "process": {
+          "command_line": "certreq -submit -config CA renew.req",
+          "name": "certreq",
+          "hash": {
+            "sha256": "7070707070707070707070707070707070707070707070707070707070707070"
+          }
+        }
+      }
+    }
+  ],
+  "raw": {
+    "context": {
+      "change_ticket": "CHG-1006"
+    },
+    "kibana.alert.rule.uuid": "rule-N/A"
+  },
+  "label": {
+    "ground_truth": "benign",
+    "technique_id": null,
+    "source": "internal:B-cert-renew"
+  }
+}

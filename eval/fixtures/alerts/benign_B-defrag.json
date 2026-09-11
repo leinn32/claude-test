@@ -1,0 +1,39 @@
+{
+  "class_uid": 2004,
+  "alert_id": "al-B-defrag",
+  "tenant_id": "integrity",
+  "time": "2026-09-01T14:00:00Z",
+  "severity_id": 1,
+  "title": "Admin activity B-defrag",
+  "rule_id": "rule-N/A",
+  "rule_name": "Admin activity B-defrag",
+  "source": "elastic",
+  "attacks": [],
+  "host": "wks-054",
+  "user": "svc_maint",
+  "evidences": [
+    {
+      "kind": "process",
+      "data": {
+        "process": {
+          "command_line": "defrag C: /O",
+          "name": "defrag",
+          "hash": {
+            "sha256": "6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f6f"
+          }
+        }
+      }
+    }
+  ],
+  "raw": {
+    "context": {
+      "change_ticket": "CHG-1005"
+    },
+    "kibana.alert.rule.uuid": "rule-N/A"
+  },
+  "label": {
+    "ground_truth": "benign",
+    "technique_id": null,
+    "source": "internal:B-defrag"
+  }
+}

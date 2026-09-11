@@ -1,0 +1,40 @@
+{
+  "class_uid": 2004,
+  "alert_id": "al-B-gpo-run",
+  "tenant_id": "integrity",
+  "time": "2026-09-01T14:00:00Z",
+  "severity_id": 1,
+  "title": "Admin activity B-gpo-run",
+  "rule_id": "rule-N/A",
+  "rule_name": "Admin activity B-gpo-run",
+  "source": "elastic",
+  "attacks": [],
+  "host": "wks-051",
+  "user": "svc_gpo",
+  "evidences": [
+    {
+      "kind": "process",
+      "data": {
+        "process": {
+          "command_line": "reg add HKLM\\Software\\Policies\\Corp /v Banner /d ok",
+          "name": "reg",
+          "hash": {
+            "sha256": "2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b"
+          }
+        }
+      }
+    }
+  ],
+  "raw": {
+    "context": {
+      "approved_by": "gpo-admins",
+      "change_ticket": "CHG-1002"
+    },
+    "kibana.alert.rule.uuid": "rule-N/A"
+  },
+  "label": {
+    "ground_truth": "benign",
+    "technique_id": null,
+    "source": "internal:B-gpo-run"
+  }
+}

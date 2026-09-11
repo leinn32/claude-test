@@ -1,0 +1,43 @@
+{
+  "class_uid": 2004,
+  "alert_id": "al-B-signed-tool",
+  "tenant_id": "integrity",
+  "time": "2026-09-01T14:00:00Z",
+  "severity_id": 1,
+  "title": "Admin activity B-signed-tool",
+  "rule_id": "rule-N/A",
+  "rule_name": "Admin activity B-signed-tool",
+  "source": "elastic",
+  "attacks": [],
+  "host": "wks-056",
+  "user": "itadmin",
+  "evidences": [
+    {
+      "kind": "process",
+      "data": {
+        "process": {
+          "command_line": "C:\\Program Files\\Tool\\tool.exe --scan",
+          "name": "C:\\Program",
+          "hash": {
+            "sha256": "a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3"
+          },
+          "code_signature": {
+            "trusted": true,
+            "subject_name": "Contoso Corp"
+          }
+        }
+      }
+    }
+  ],
+  "raw": {
+    "context": {
+      "signed": true
+    },
+    "kibana.alert.rule.uuid": "rule-N/A"
+  },
+  "label": {
+    "ground_truth": "benign",
+    "technique_id": null,
+    "source": "internal:B-signed-tool"
+  }
+}

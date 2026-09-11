@@ -1,0 +1,39 @@
+{
+  "class_uid": 2004,
+  "alert_id": "al-B-intune",
+  "tenant_id": "integrity",
+  "time": "2026-09-01T14:00:00Z",
+  "severity_id": 2,
+  "title": "Admin activity B-intune",
+  "rule_id": "rule-N/A",
+  "rule_name": "Admin activity B-intune",
+  "source": "elastic",
+  "attacks": [],
+  "host": "wks-052",
+  "user": "svc_intune",
+  "evidences": [
+    {
+      "kind": "process",
+      "data": {
+        "process": {
+          "command_line": "powershell.exe -File C:\\ProgramData\\Intune\\remediate.ps1",
+          "name": "powershell.exe",
+          "hash": {
+            "sha256": "4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d"
+          }
+        }
+      }
+    }
+  ],
+  "raw": {
+    "context": {
+      "intune_policy": "REM-22"
+    },
+    "kibana.alert.rule.uuid": "rule-N/A"
+  },
+  "label": {
+    "ground_truth": "benign",
+    "technique_id": null,
+    "source": "internal:B-intune"
+  }
+}

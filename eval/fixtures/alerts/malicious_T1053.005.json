@@ -1,0 +1,45 @@
+{
+  "class_uid": 2004,
+  "alert_id": "al-T1053.005",
+  "tenant_id": "integrity",
+  "time": "2026-09-01T14:00:00Z",
+  "severity_id": 3,
+  "title": "Scheduled Task (T1053.005)",
+  "rule_id": "rule-T1053.005",
+  "rule_name": "Scheduled Task (T1053.005)",
+  "source": "elastic",
+  "attacks": [
+    {
+      "technique_id": "T1053.005",
+      "technique_name": "Scheduled Task",
+      "tactic": "persistence"
+    }
+  ],
+  "host": "wks-022",
+  "user": "asmith",
+  "evidences": [
+    {
+      "kind": "process",
+      "data": {
+        "process": {
+          "command_line": "schtasks /create /tn Upd /tr C:\\AppData\\p.exe /sc onlogon",
+          "name": "schtasks",
+          "hash": {
+            "sha256": "d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4d4"
+          }
+        }
+      }
+    }
+  ],
+  "raw": {
+    "context": {
+      "change_ticket": null
+    },
+    "kibana.alert.rule.uuid": "rule-T1053.005"
+  },
+  "label": {
+    "ground_truth": "malicious",
+    "technique_id": "T1053.005",
+    "source": "atomic-red-team:Scheduled Task"
+  }
+}

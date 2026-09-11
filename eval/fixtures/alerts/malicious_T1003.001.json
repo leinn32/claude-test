@@ -1,0 +1,45 @@
+{
+  "class_uid": 2004,
+  "alert_id": "al-T1003.001",
+  "tenant_id": "integrity",
+  "time": "2026-09-01T14:00:00Z",
+  "severity_id": 5,
+  "title": "LSASS Memory (T1003.001)",
+  "rule_id": "rule-T1003.001",
+  "rule_name": "LSASS Memory (T1003.001)",
+  "source": "elastic",
+  "attacks": [
+    {
+      "technique_id": "T1003.001",
+      "technique_name": "LSASS Memory",
+      "tactic": "credential-access"
+    }
+  ],
+  "host": "wks-014",
+  "user": "jdoe",
+  "evidences": [
+    {
+      "kind": "process",
+      "data": {
+        "process": {
+          "command_line": "procdump.exe -ma lsass.exe C:\\Temp\\l.dmp",
+          "name": "procdump.exe",
+          "hash": {
+            "sha256": "b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2"
+          }
+        }
+      }
+    }
+  ],
+  "raw": {
+    "context": {
+      "change_ticket": null
+    },
+    "kibana.alert.rule.uuid": "rule-T1003.001"
+  },
+  "label": {
+    "ground_truth": "malicious",
+    "technique_id": "T1003.001",
+    "source": "atomic-red-team:LSASS Memory"
+  }
+}

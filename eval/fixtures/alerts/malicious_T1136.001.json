@@ -1,0 +1,45 @@
+{
+  "class_uid": 2004,
+  "alert_id": "al-T1136.001",
+  "tenant_id": "integrity",
+  "time": "2026-09-01T14:00:00Z",
+  "severity_id": 4,
+  "title": "Create Local Account (T1136.001)",
+  "rule_id": "rule-T1136.001",
+  "rule_name": "Create Local Account (T1136.001)",
+  "source": "elastic",
+  "attacks": [
+    {
+      "technique_id": "T1136.001",
+      "technique_name": "Create Local Account",
+      "tactic": "persistence"
+    }
+  ],
+  "host": "srv-app-2",
+  "user": "administrator",
+  "evidences": [
+    {
+      "kind": "process",
+      "data": {
+        "process": {
+          "command_line": "net user backdoor P@ssw0rd! /add",
+          "name": "net",
+          "hash": {
+            "sha256": "c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9c9"
+          }
+        }
+      }
+    }
+  ],
+  "raw": {
+    "context": {
+      "change_ticket": null
+    },
+    "kibana.alert.rule.uuid": "rule-T1136.001"
+  },
+  "label": {
+    "ground_truth": "malicious",
+    "technique_id": "T1136.001",
+    "source": "atomic-red-team:Create Local Account"
+  }
+}

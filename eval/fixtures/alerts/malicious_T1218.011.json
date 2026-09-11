@@ -1,0 +1,48 @@
+{
+  "class_uid": 2004,
+  "alert_id": "al-T1218.011",
+  "tenant_id": "integrity",
+  "time": "2026-09-01T14:00:00Z",
+  "severity_id": 4,
+  "title": "Rundll32 Proxy Exec (T1218.011)",
+  "rule_id": "rule-T1218.011",
+  "rule_name": "Rundll32 Proxy Exec (T1218.011)",
+  "source": "elastic",
+  "attacks": [
+    {
+      "technique_id": "T1218.011",
+      "technique_name": "Rundll32 Proxy Exec",
+      "tactic": "defense-evasion"
+    }
+  ],
+  "host": "wks-031",
+  "user": "bwayne",
+  "evidences": [
+    {
+      "kind": "process",
+      "data": {
+        "process": {
+          "command_line": "rundll32.exe javascript:\"\\..\\mshtml,RunHTMLApplication\"",
+          "name": "rundll32.exe",
+          "hash": {
+            "sha256": "a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7"
+          }
+        },
+        "destination": {
+          "ip": "198.51.100.9"
+        }
+      }
+    }
+  ],
+  "raw": {
+    "context": {
+      "change_ticket": null
+    },
+    "kibana.alert.rule.uuid": "rule-T1218.011"
+  },
+  "label": {
+    "ground_truth": "malicious",
+    "technique_id": "T1218.011",
+    "source": "atomic-red-team:Rundll32 Proxy Exec"
+  }
+}

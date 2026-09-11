@@ -1,0 +1,43 @@
+{
+  "class_uid": 2004,
+  "alert_id": "al-B-choco",
+  "tenant_id": "integrity",
+  "time": "2026-09-01T14:00:00Z",
+  "severity_id": 1,
+  "title": "Admin activity B-choco",
+  "rule_id": "rule-N/A",
+  "rule_name": "Admin activity B-choco",
+  "source": "elastic",
+  "attacks": [],
+  "host": "wks-053",
+  "user": "itadmin",
+  "evidences": [
+    {
+      "kind": "process",
+      "data": {
+        "process": {
+          "command_line": "choco upgrade all -y",
+          "name": "choco",
+          "hash": {
+            "sha256": "5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e"
+          }
+        },
+        "destination": {
+          "ip": "199.16.156.1"
+        }
+      }
+    }
+  ],
+  "raw": {
+    "context": {
+      "change_ticket": "CHG-1004",
+      "approved_by": "it"
+    },
+    "kibana.alert.rule.uuid": "rule-N/A"
+  },
+  "label": {
+    "ground_truth": "benign",
+    "technique_id": null,
+    "source": "internal:B-choco"
+  }
+}
