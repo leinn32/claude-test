@@ -1,0 +1,46 @@
+[project]
+name = "agentic-soc"
+version = "0.0.1"
+description = "Integrity.cx agentic SOC v0 - observe/recommend only, multi-tenant MDR scaffold on the Claude Agent SDK"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "Proprietary" }
+dependencies = [
+  # Verified against installed 0.2.152 (see docs/sdk-versions.md)
+  "claude-agent-sdk>=0.2.152",
+  "pydantic>=2.11",
+  "duckdb>=1.3",
+  "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.3",
+  "pytest-asyncio>=0.24",
+]
+# Real integrations (not needed for offline v0 run)
+integrations = [
+  "elasticsearch>=8.15",
+  "pyiceberg>=0.9",
+  "httpx>=0.27",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+asyncio_mode = "auto"
+addopts = "-q"
+filterwarnings = ["error::DeprecationWarning:agentic_soc.*"]
+
+[tool.setuptools]
+packages = [
+  "schemas", "audit", "gates", "gates.human_approval",
+  "mcp_servers", "mcp_servers.elastic", "mcp_servers.lake", "mcp_servers.tracecat", "mcp_servers.threatintel",
+  "agents", "agents.common", "agents.triage", "agents.investigation", "agents.enrichment",
+  "agents.response_recommender", "agents.reviewer", "agents.report_writer",
+  "tenants", "eval", "eval.harness", "eval.injection",
+]
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
